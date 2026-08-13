@@ -1,0 +1,1 @@
+PocketBase version: 0.39.10

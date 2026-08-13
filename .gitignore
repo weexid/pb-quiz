@@ -1,0 +1,22 @@
+# PocketBase runtime data
+pb_data/
+
+# PocketBase executable
+pocketbase
+pocketbase.exe
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor / IDE
+.vscode/
+.idea/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
